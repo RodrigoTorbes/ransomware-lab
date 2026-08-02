@@ -123,7 +123,7 @@ teste.txt.enc + chave.key
 ## Clonar o repositório
 
 ```bash
-git clone https://github.com/SEU-USUARIO/SEU-REPOSITORIO.git
+git clone https://github.com/RodrigoTorbes/ransomware-lab.git
 ```
 
 Entrar na pasta:
