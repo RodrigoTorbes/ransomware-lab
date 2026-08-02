@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Ambiente virtual
+venv/
+.venv/
+
+# Arquivos gerados pelo laboratório
+files/*.key
+files/*.enc
+files/teste_recuperado.txt
+
+# Configurações de IDE
+.vscode/
+.idea/

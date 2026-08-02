@@ -1,0 +1,3 @@
+Este é um arquivo criado exclusivamente para o laboratório.
+
+O objetivo é demonstrar a criptografia e a recuperação de arquivos usando Python.
